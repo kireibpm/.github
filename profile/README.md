@@ -23,4 +23,14 @@ problem. Archive filenames retain the internal version `2024.2-u0`.
 See the [release notes](https://github.com/kireibpm/kireibpm-studio/releases/tag/2024.2a)
 and [project documentation](https://github.com/kireibpm/kireibpm-general).
 
-An ARM64 Docker image has been built locally but is not yet published.
+## Docker image
+
+The [2024.2a Docker image](https://github.com/orgs/kireibpm/packages/container/package/kireibpm)
+is available for Linux ARM64:
+
+```sh
+docker pull ghcr.io/kireibpm/kireibpm:2024.2a
+```
+
+The image includes default monitoring credentials and is for testing only.
+Successful login has not yet been verified.
