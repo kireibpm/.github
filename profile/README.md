@@ -34,3 +34,7 @@ docker pull ghcr.io/kireibpm/kireibpm:2024.2a
 
 The image includes default monitoring credentials and is for testing only.
 Successful login has not yet been verified.
+
+For a local PostgreSQL setup, see the
+[Docker Compose example](https://github.com/kireibpm/kireibpm-distrib/tree/main/docker#local-alpha-example-with-postgresql).
+It uses PostgreSQL 12, which is end-of-life, and is not intended for production.
